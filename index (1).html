@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>個人履歷｜林宥任 - 設備工程師</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-dark: #0f172a;
+      --primary-navy: #1e293b;
+      --accent-cyan: #0284c7;
+      --accent-light: #e0f2fe;
+      --bg-light: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.7;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0369a1 100%);
+      color: #ffffff;
+      padding: 5.5rem 0 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      background-color: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #7dd3fc;
+      font-weight: 600;
+      padding: 0.4rem 1rem;
+      border-radius: 50rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-img-wrapper {
+      position: relative;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .hero-img-wrapper img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contact-chip {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f8fafc;
+      padding: 0.45rem 0.9rem;
+      border-radius: 0.5rem;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .contact-chip:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-weight: 700;
+      color: var(--primary-dark);
+      position: relative;
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.2rem;
+      bottom: 0.2rem;
+      width: 4px;
+      background-color: var(--accent-cyan);
+      border-radius: 2px;
+    }
+
+    /* Cards */
+    .resume-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 0.85rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .resume-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 1.75rem;
+      border-left: 2px solid #bae6fd;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.28rem;
+      top: 0.35rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--accent-cyan);
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 2px var(--accent-cyan);
+    }
+
+    /* Feature Image Banner */
+    .feature-img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 0.65rem;
+    }
+
+    /* Skill Table */
+    .table-custom th {
+      background-color: var(--primary-navy);
+      color: #ffffff;
+      font-weight: 600;
+      border: none;
+    }
+
+    .table-custom td {
+      vertical-align: middle;
+      border-color: var(--border-color);
+    }
+
+    /* Trait Pills */
+    .trait-box {
+      border-left: 3px solid var(--accent-cyan);
+      background-color: #f1f5f9;
+      padding: 0.85rem 1rem;
+      border-radius: 0 0.5rem 0.5rem 0;
+      height: 100%;
+    }
+
+    /* Floating i18n Switcher */
+    .i18n-floating {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 1050;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(10px);
+      padding: 6px;
+      border-radius: 50rem;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .i18n-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 50rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .i18n-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .i18n-btn.active {
+      background: var(--accent-cyan);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.45);
+    }
+
+    @media print {
+      .navbar, .i18n-floating, .no-print {
+        display: none !important;
+      }
+      .hero-section {
+        padding: 2rem 0;
+        background: #0f172a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .resume-card {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-cpu-fill text-info"></i>
+        <span data-i18n="nav_brand">林宥任｜設備工程師</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-medium">
+          <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">個人簡介</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience" data-i18n="nav_exp">實習經歷</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipment" data-i18n="nav_equip">設備實務</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project" data-i18n="nav_proj">專題與學歷</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav_skills">專業技能</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aspiration" data-i18n="nav_asp">自我期許</a></li>
+        </ul>
+        <button onclick="window.print()" class="btn btn-sm btn-outline-info ms-lg-3 no-print">
+          <i class="bi bi-printer me-1"></i><span data-i18n="btn_print">列印 / 存為 PDF</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero-section">
+    <div class="container position-relative z-1">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-3">
+            <i class="bi bi-gear-wide-connected"></i>
+            <span data-i18n="hero_role">應徵職位：設備工程師</span>
+          </div>
+          <h1 class="display-5 fw-bold mb-2" data-i18n="hero_name">林宥任</h1>
+          <p class="lead text-info fw-medium mb-4" data-i18n="hero_edu">
+            國立勤益科技大學｜資訊工程系 大學二年級
+          </p>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <a href="tel:0911675080" class="contact-chip">
+              <i class="bi bi-telephone-fill text-info"></i>
+              <span>0911-675-080</span>
+            </a>
+            <a href="mailto:ylin32453@gmail.com" class="contact-chip">
+              <i class="bi bi-envelope-fill text-info"></i>
+              <span>ylin32453@gmail.com</span>
+            </a>
+            <span class="contact-chip">
+              <i class="bi bi-award-fill text-warning"></i>
+              <span data-i18n="hero_cert">電腦硬體裝修丙級技術士</span>
+            </span>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80"
+              alt="Industrial Automation & Robotics"
+              onerror="this.src='https://placehold.co/900x500/1e293b/38bdf8?text=Automation+%26+Equipment+Engineering'"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5">
+
+    <!-- 二、個人簡介 -->
+    <section id="about" class="mb-5">
+      <div class="resume-card p-4 p-md-5">
+        <h2 class="h4 section-title" data-i18n="sec_about">二、個人簡介</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            <p class="mb-3" data-i18n="about_p1">
+              具備 Arduino 專題實作及多年工廠實習經驗，從高中至大學持續累積機械設備操作、生產流程及設備維護相關技能。曾參與 Arduino 濕度感測器製作，具備基礎程式設計、感測器應用及軟硬體整合概念。
+            </p>
+            <p class="mb-3" data-i18n="about_p2">
+              高三時進入業泓股份有限公司實習一年，主要負責機台上下料、生產作業、產品轉站及機台基本維護。大一、大二期間持續於台萬股份有限公司實習，目前擔任技術員，工作內容包含機械手臂點位調整、機台維護、設備異常確認、基本故障排除及生產作業。
+            </p>
+            <p class="mb-3" data-i18n="about_p3">
+              在實習期間也接觸 AI 450、811、SP-812 等自動化設備，累積機械手臂、Sensor、輸送帶、震動盤及視覺辨識系統相關實務經驗。
+            </p>
+            <p class="mb-0 fw-medium text-dark" data-i18n="about_p4">
+              透過不同階段的實習經驗，培養機台操作、設備維護、異常排除及現場應變能力，並具備認真負責、主動學習及團隊合作的工作態度。未來希望朝設備工程及自動化設備維護領域發展。
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <img
+              src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80"
+              alt="Automated Production Line"
+              class="feature-img shadow-sm mb-2"
+              onerror="this.src='https://placehold.co/800x450/e2e8f0/0f172a?text=Smart+Factory+Production'"
+            />
+            <div class="small text-muted text-center" data-i18n="about_img_cap">
+              自動化產線與精密機械設備實務操作
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 五、工作與實習經歷 -->
+    <section id="experience" class="mb-5">
+      <div class="resume-card p-4 p-md-5">
+        <h2 class="h4 section-title" data-i18n="sec_exp">五、工作與實習經歷</h2>
+        <div class="timeline mt-4">
+
+          <!-- 台萬股份有限公司 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+              <h3 class="h5 fw-bold mb-0 text-dark" data-i18n="exp2_title">2. 台萬股份有限公司｜技術員實習生</h3>
+              <span class="badge bg-primary rounded-pill px-3 py-2" data-i18n="exp2_period">大一至大二，目前持續實習中</span>
+            </div>
+            <div class="row g-3 mt-1">
+              <div class="col-md-7">
+                <h4 class="h6 fw-bold text-secondary" data-i18n="lbl_duties">主要工作內容：</h4>
+                <ul class="small text-muted mb-0 ps-3">
+                  <li data-i18n="exp2_d1">負責生產線設備操作及產品生產作業。</li>
+                  <li data-i18n="exp2_d2">調整機械手臂運作點位，確保設備運作位置符合生產需求。</li>
+                  <li data-i18n="exp2_d3">負責機台日常維護及基本保養。</li>
+                  <li data-i18n="exp2_d4">處理機台鳴叫及設備異常警報，協助確認問題並恢復正常運作。</li>
+                  <li data-i18n="exp2_d5">接觸 AI 450、811、SP-812 等自動化設備。</li>
+                  <li data-i18n="exp2_d6">協助確認 Sensor、輸送帶、震動盤及視覺辨識系統異常。</li>
+                  <li data-i18n="exp2_d7">配合相關人員進行設備零件更換、點位調整及異常改善。</li>
+                  <li data-i18n="exp2_d8">檢查軸心品質，確認異物、牙紋不良及歪斜等問題。</li>
+                  <li data-i18n="exp2_d9">整理設備異常紀錄，撰寫報告並回報主管。</li>
+                  <li data-i18n="exp2_d10">配合現場生產需求，維持生產線正常運作。</li>
+                </ul>
+              </div>
+              <div class="col-md-5">
+                <div class="bg-light p-3 rounded-3 border h-100">
+                  <h4 class="h6 fw-bold text-primary" data-i18n="lbl_outcome">實習學習成果：</h4>
+                  <p class="small text-muted mb-0" data-i18n="exp2_out">
+                    透過持續實習，累積機械手臂點位調整、機台維護及設備異常處理經驗，進一步了解自動化設備的運作方式。也透過實際參與設備異常確認及改善作業，提升設備操作熟練度、現場應變能力及問題分析能力。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 業泓股份有限公司 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+              <h3 class="h5 fw-bold mb-0 text-dark" data-i18n="exp1_title">1. 業泓股份有限公司｜實習生</h3>
+              <span class="badge bg-secondary rounded-pill px-3 py-2" data-i18n="exp1_period">高中三年級，為期一年</span>
+            </div>
+            <div class="row g-3 mt-1">
+              <div class="col-md-7">
+                <h4 class="h6 fw-bold text-secondary" data-i18n="lbl_duties">主要工作內容：</h4>
+                <ul class="small text-muted mb-0 ps-3">
+                  <li data-i18n="exp1_d1">負責生產機台上下料作業。</li>
+                  <li data-i18n="exp1_d2">操作及看顧機台，確認設備正常運作。</li>
+                  <li data-i18n="exp1_d3">將完成加工的產品整理並送至指定站點，銜接下一道生產流程。</li>
+                  <li data-i18n="exp1_d4">協助機台基本故障排除。</li>
+                  <li data-i18n="exp1_d5">學習機台維修及日常設備保養維護。</li>
+                  <li data-i18n="exp1_d6">確保生產流程順暢及產品正常交接。</li>
+                </ul>
+              </div>
+              <div class="col-md-5">
+                <div class="bg-light p-3 rounded-3 border h-100">
+                  <h4 class="h6 fw-bold text-primary" data-i18n="lbl_outcome">實習學習成果：</h4>
+                  <p class="small text-muted mb-0" data-i18n="exp1_out">
+                    透過一年的實習，熟悉工廠現場的生產流程與機台操作方式，並學習設備維護、基本故障排除及現場作業安全觀念，提升實際操作與問題處理能力。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 六、設備實務經驗 -->
+    <section id="equipment" class="mb-5">
+      <div class="resume-card p-4 p-md-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+          <h2 class="h4 section-title mb-0" data-i18n="sec_equip">六、設備實務經驗</h2>
+          <span class="badge bg-info-subtle text-primary border border-info-subtle px-3 py-2" data-i18n="equip_badge">
+            自動化設備・機械手臂・感測控制・機構維護
+          </span>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1. 機械手臂及自動化設備 -->
+          <div class="col-md-6">
+            <div class="border rounded-3 p-4 h-100 bg-white">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <span class="badge bg-primary p-2"><i class="bi bi-robot fs-5"></i></span>
+                <h3 class="h6 fw-bold mb-0" data-i18n="eq1_title">機械手臂及自動化設備</h3>
+              </div>
+              <ul class="small text-muted mb-0 ps-3">
+                <li data-i18n="eq1_1">SP-450 R2、R3、R4 機械手臂點位確認及調整。</li>
+                <li data-i18n="eq1_2">機械手臂撞機後的關節及點位重新確認。</li>
+                <li data-i18n="eq1_3">夾爪位置異常、物料滑落及設備干涉狀況確認。</li>
+                <li data-i18n="eq1_4">了解機械手臂與生產設備的配合作業流程。</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2. Sensor及設備控制 -->
+          <div class="col-md-6">
+            <div class="border rounded-3 p-4 h-100 bg-white">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <span class="badge bg-info text-dark p-2"><i class="bi bi-broadcast-pin fs-5"></i></span>
+                <h3 class="h6 fw-bold mb-0" data-i18n="eq2_title">Sensor及設備控制</h3>
+              </div>
+              <ul class="small text-muted mb-0 ps-3">
+                <li data-i18n="eq2_1">Sensor 感應異常及設備警報確認。</li>
+                <li data-i18n="eq2_2">視覺辨識系統異常確認及調整。</li>
+                <li data-i18n="eq2_3">輸送帶送料異常及物料位置偏移確認。</li>
+                <li data-i18n="eq2_4">退料感測及設備動作異常追蹤。</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3. 設備機構及維護 -->
+          <div class="col-md-6">
+            <div class="border rounded-3 p-4 h-100 bg-white">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <span class="badge bg-dark p-2"><i class="bi bi-wrench-adjustable-circle fs-5"></i></span>
+                <h3 class="h6 fw-bold mb-0" data-i18n="eq3_title">設備機構及維護</h3>
+              </div>
+              <ul class="small text-muted mb-0 ps-3">
+                <li data-i18n="eq3_1">震動盤送料異常確認。</li>
+                <li data-i18n="eq3_2">反光片插銷模具打磨及調整。</li>
+                <li data-i18n="eq3_3">鎖付套筒磨損及零件更換作業。</li>
+                <li data-i18n="eq3_4">設備清潔、基本保養及異常追蹤。</li>
+                <li data-i18n="eq3_5">SP-812 轉盤及後蓋模具異常追蹤。</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 4. 品質檢查及異常回報 -->
+          <div class="col-md-6">
+            <div class="border rounded-3 p-4 h-100 bg-white">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <span class="badge bg-success p-2"><i class="bi bi-clipboard2-check fs-5"></i></span>
+                <h3 class="h6 fw-bold mb-0" data-i18n="eq4_title">品質檢查及異常回報</h3>
+              </div>
+              <ul class="small text-muted mb-0 ps-3">
+                <li data-i18n="eq4_1">軸心異物、牙紋不良、無牙紋及歪斜檢查。</li>
+                <li data-i18n="eq4_2">反修品及不良品確認。</li>
+                <li data-i18n="eq4_3">設備異常原因、影響及處理方式整理。</li>
+                <li data-i18n="eq4_4">撰寫異常報告並向主管及相關人員回報。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Strip -->
+        <div class="row g-3 mt-3">
+          <div class="col-md-6">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+              alt="Sensor and Control Circuit"
+              class="feature-img"
+              onerror="this.src='https://placehold.co/800x400/1e293b/7dd3fc?text=Sensor+%26+Control+Systems'"
+            />
+          </div>
+          <div class="col-md-6">
+            <img
+              src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=800&q=80"
+              alt="Precision Mechanical Parts"
+              class="feature-img"
+              onerror="this.src='https://placehold.co/800x400/0f172a/38bdf8?text=Precision+Mechanics+%26+Maintenance'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三、學歷與學習經歷 & 四、專題實作經驗 -->
+    <section id="project" class="mb-5">
+      <div class="row g-4">
+        <!-- 三、學歷與學習經歷 -->
+        <div class="col-lg-5">
+          <div class="resume-card p-4 h-100">
+            <h2 class="h4 section-title" data-i18n="sec_edu">三、學歷與學習經歷</h2>
+
+            <div class="mb-4 pb-3 border-bottom">
+              <div class="d-flex justify-content-between align-items-start">
+                <h3 class="h6 fw-bold text-primary mb-1" data-i18n="edu_uni">國立勤益科技大學</h3>
+                <span class="badge bg-primary-subtle text-primary" data-i18n="edu_uni_grade">大學二年級</span>
+              </div>
+              <p class="small fw-semibold mb-1" data-i18n="edu_uni_dept">科系：資訊工程系</p>
+              <p class="small text-muted mb-0" data-i18n="edu_uni_focus">
+                學習方向：資訊技術、程式設計及電腦硬體相關知識。
+              </p>
+            </div>
+
+            <div class="mb-4 pb-3 border-bottom">
+              <h3 class="h6 fw-bold text-dark mb-2" data-i18n="edu_hs">高中學習經歷</h3>
+              <ul class="small text-muted mb-0 ps-3">
+                <li data-i18n="edu_hs_1">曾參與 Arduino 程式設計課程。</li>
+                <li data-i18n="edu_hs_2">具備基礎程式設計及感測器應用概念。</li>
+                <li data-i18n="edu_hs_3">參與 Arduino 濕度感測器專題製作。</li>
+              </ul>
+            </div>
+
+            <!-- 八、證照 -->
+            <div>
+              <h2 class="h5 section-title" data-i18n="sec_cert">八、證照</h2>
+              <div class="d-flex align-items-center gap-3 bg-light p-3 rounded-3 border">
+                <i class="bi bi-patch-check-fill fs-3 text-warning"></i>
+                <div>
+                  <div class="fw-bold text-dark" data-i18n="cert_name">電腦硬體裝修丙級技術士</div>
+                  <div class="small text-muted" data-i18n="cert_sub">中華民國技術士證照</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 四、專題實作經驗 -->
+        <div class="col-lg-7">
+          <div class="resume-card p-4 h-100">
+            <h2 class="h4 section-title" data-i18n="sec_proj">四、專題實作經驗</h2>
+            <h3 class="h5 fw-bold text-primary mb-3" data-i18n="proj_title">Arduino 濕度感測器製作</h3>
+
+            <div class="mb-3">
+              <img
+                src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=900&q=80"
+                alt="Arduino Microcontroller Project"
+                class="feature-img"
+                onerror="this.src='https://placehold.co/900x420/0f172a/38bdf8?text=Arduino+Humidity+Sensor+Project'"
+              />
+            </div>
+
+            <ul class="small text-muted mb-0 ps-3">
+              <li class="mb-1" data-i18n="proj_1">高一參與 Arduino 程式設計課程。</li>
+              <li class="mb-1" data-i18n="proj_2">使用 Arduino 開發板搭配濕度感測器，製作環境濕度偵測裝置。</li>
+              <li class="mb-1" data-i18n="proj_3">整合手機顯示功能，使使用者能透過手機查看感測器所偵測的濕度數據。</li>
+              <li class="mb-1" data-i18n="proj_4">學習 Arduino 基本操作、感測器應用及程式設計。</li>
+              <li data-i18n="proj_5">培養軟硬體整合、實作及問題解決能力。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 七、專業技能 & 九、個人特質與工作態度 -->
+    <section id="skills" class="mb-5">
+      <div class="row g-4">
+        <!-- 七、專業技能 -->
+        <div class="col-lg-7">
+          <div class="resume-card p-4 h-100">
+            <h2 class="h4 section-title" data-i18n="sec_skills">七、專業技能</h2>
+            <div class="table-responsive">
+              <table class="table table-hover table-custom mb-0 small">
+                <thead>
+                  <tr>
+                    <th style="width: 30%;" data-i18n="th_cat">技能類別</th>
+                    <th data-i18n="th_cap">具備能力</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk1_cat">Arduino 應用</td>
+                    <td data-i18n="sk1_cap">Arduino 基礎操作、濕度感測器應用</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk2_cat">程式設計</td>
+                    <td data-i18n="sk2_cap">基礎程式設計概念</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk3_cat">機台操作</td>
+                    <td data-i18n="sk3_cap">生產設備操作、上下料、機台看顧</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk4_cat">自動化設備</td>
+                    <td data-i18n="sk4_cap">機械手臂點位調整</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk5_cat">感測系統</td>
+                    <td data-i18n="sk5_cap">Sensor、視覺辨識異常確認</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk6_cat">設備維護</td>
+                    <td data-i18n="sk6_cap">機台日常保養、基本維修及異常處理</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk7_cat">生產作業</td>
+                    <td data-i18n="sk7_cap">生產流程、產品轉站及站點交接</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-bold" data-i18n="sk8_cat">問題處理</td>
+                    <td data-i18n="sk8_cap">設備警報確認、基本故障排除及異常回報</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 九、個人特質與工作態度 -->
+        <div class="col-lg-5">
+          <div class="resume-card p-4 h-100">
+            <h2 class="h4 section-title" data-i18n="sec_traits">九、個人特質與工作態度</h2>
+            <div class="d-flex flex-column gap-3">
+              <div class="trait-box">
+                <div class="fw-bold text-dark" data-i18n="tr1_t">認真負責</div>
+                <div class="small text-muted" data-i18n="tr1_d">重視工作品質，確實完成交辦事項。</div>
+              </div>
+              <div class="trait-box">
+                <div class="fw-bold text-dark" data-i18n="tr2_t">主動學習</div>
+                <div class="small text-muted" data-i18n="tr2_d">願意學習新的機械設備操作及維修技術。</div>
+              </div>
+              <div class="trait-box">
+                <div class="fw-bold text-dark" data-i18n="tr3_t">實務能力</div>
+                <div class="small text-muted" data-i18n="tr3_d">具備多年工廠現場操作及設備維護相關經驗。</div>
+              </div>
+              <div class="trait-box">
+                <div class="fw-bold text-dark" data-i18n="tr4_t">應變能力</div>
+                <div class="small text-muted" data-i18n="tr4_d">面對機台異常時，能協助確認問題並配合處理。</div>
+              </div>
+              <div class="trait-box">
+                <div class="fw-bold text-dark" data-i18n="tr5_t">團隊合作</div>
+                <div class="small text-muted" data-i18n="tr5_d">能配合現場人員及生產需求，維持工作流程順暢。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 十、自我期許 -->
+    <section id="aspiration" class="mb-4">
+      <div class="resume-card p-4 p-md-5" style="background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);">
+        <h2 class="h4 section-title" data-i18n="sec_asp">十、自我期許</h2>
+        <p class="mb-3" data-i18n="asp_p1">
+          從高中開始接觸 Arduino 專題，到後續進入不同公司實習，我逐漸培養出對機械設備、自動化技術及工廠生產流程的興趣。
+        </p>
+        <p class="mb-3" data-i18n="asp_p2">
+          透過業泓股份有限公司及台萬股份有限公司的實習經驗，我累積了不同類型的機台操作與設備維護經驗，也接觸機械手臂點位調整、Sensor 感測、設備異常確認及基本故障排除等工作。
+        </p>
+        <blockquote class="blockquote border-start border-4 border-primary ps-3 my-3">
+          <p class="fs-6 fw-bold text-primary mb-0" data-i18n="asp_quote">
+            「我認為設備工程不只是讓機台正常運作，更需要具備觀察、分析及解決問題的能力。」
+          </p>
+        </blockquote>
+        <p class="mb-0" data-i18n="asp_p3">
+          未來希望能進入科技製造或半導體相關產業，持續提升機械設備、自動化控制及機械手臂相關專業能力，累積更多設備維修與故障排除經驗，逐步成為具備獨立作業及問題解決能力的設備工程人才。
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-secondary py-4 mt-5">
+    <div class="container text-center small">
+      <div class="text-light fw-semibold mb-1" data-i18n="footer_name">林宥任 (You-Ren Lin)｜設備工程師個人履歷</div>
+      <div>Tel: 0911-675-080 ｜ Email: ylin32453@gmail.com</div>
+    </div>
+  </footer>
+
+  <!-- Bottom-Right Floating i18n Switcher -->
+  <div class="i18n-floating" role="group" aria-label="Language Switcher">
+    <i class="bi bi-translate text-info ms-2 me-1"></i>
+    <button type="button" class="i18n-btn active" data-lang="zh-TW" onclick="setLanguage('zh-TW')">繁體中文</button>
+    <button type="button" class="i18n-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+    <button type="button" class="i18n-btn" data-lang="ja" onclick="setLanguage('ja')">日本語</button>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- i18n Translations & Script -->
+  <script>
+    const translations = {
+      "zh-TW": {
+        page_title: "個人履歷｜林宥任 - 設備工程師",
+        nav_brand: "林宥任｜設備工程師",
+        nav_about: "個人簡介",
+        nav_exp: "實習經歷",
+        nav_equip: "設備實務",
+        nav_proj: "專題與學歷",
+        nav_skills: "專業技能",
+        nav_asp: "自我期許",
+        btn_print: "列印 / 存為 PDF",
+        hero_role: "應徵職位：設備工程師",
+        hero_name: "林宥任",
+        hero_edu: "國立勤益科技大學｜資訊工程系 大學二年級",
+        hero_cert: "電腦硬體裝修丙級技術士",
+        sec_about: "二、個人簡介",
+        about_p1: "具備 Arduino 專題實作及多年工廠實習經驗，從高中至大學持續累積機械設備操作、生產流程及設備維護相關技能。曾參與 Arduino 濕度感測器製作，具備基礎程式設計、感測器應用及軟硬體整合概念。",
+        about_p2: "高三時進入業泓股份有限公司實習一年，主要負責機台上下料、生產作業、產品轉站及機台基本維護。大一、大二期間持續於台萬股份有限公司實習，目前擔任技術員，工作內容包含機械手臂點位調整、機台維護、設備異常確認、基本故障排除及生產作業。",
+        about_p3: "在實習期間也接觸 AI 450、811、SP-812 等自動化設備，累積機械手臂、Sensor、輸送帶、震動盤及視覺辨識系統相關實務經驗。",
+        about_p4: "透過不同階段的實習經驗，培養機台操作、設備維護、異常排除及現場應變能力，並具備認真負責、主動學習及團隊合作的工作態度。未來希望朝設備工程及自動化設備維護領域發展。",
+        about_img_cap: "自動化產線與精密機械設備實務操作",
+        sec_exp: "五、工作與實習經歷",
+        lbl_duties: "主要工作內容：",
+        lbl_outcome: "實習學習成果：",
+        exp2_title: "2. 台萬股份有限公司｜技術員實習生",
+        exp2_period: "大一至大二，目前持續實習中",
+        exp2_d1: "負責生產線設備操作及產品生產作業。",
+        exp2_d2: "調整機械手臂運作點位，確保設備運作位置符合生產需求。",
+        exp2_d3: "負責機台日常維護及基本保養。",
+        exp2_d4: "處理機台鳴叫及設備異常警報，協助確認問題並恢復正常運作。",
+        exp2_d5: "接觸 AI 450、811、SP-812 等自動化設備。",
+        exp2_d6: "協助確認 Sensor、輸送帶、震動盤及視覺辨識系統異常。",
+        exp2_d7: "配合相關人員進行設備零件更換、點位調整及異常改善。",
+        exp2_d8: "檢查軸心品質，確認異物、牙紋不良及歪斜等問題。",
+        exp2_d9: "整理設備異常紀錄，撰寫報告並回報主管。",
+        exp2_d10: "配合現場生產需求，維持生產線正常運作。",
+        exp2_out: "透過持續實習，累積機械手臂點位調整、機台維護及設備異常處理經驗，進一步了解自動化設備的運作方式。也透過實際參與設備異常確認及改善作業，提升設備操作熟練度、現場應變能力及問題分析能力。",
+        exp1_title: "1. 業泓股份有限公司｜實習生",
+        exp1_period: "高中三年級，為期一年",
+        exp1_d1: "負責生產機台上下料作業。",
+        exp1_d2: "操作及看顧機台，確認設備正常運作。",
+        exp1_d3: "將完成加工的產品整理並送至指定站點，銜接下一道生產流程。",
+        exp1_d4: "協助機台基本故障排除。",
+        exp1_d5: "學習機台維修及日常設備保養維護。",
+        exp1_d6: "確保生產流程順暢及產品正常交接。",
+        exp1_out: "透過一年的實習，熟悉工廠現場的生產流程與機台操作方式，並學習設備維護、基本故障排除及現場作業安全觀念，提升實際操作與問題處理能力。",
+        sec_equip: "六、設備實務經驗",
+        equip_badge: "自動化設備・機械手臂・感測控制・機構維護",
+        eq1_title: "機械手臂及自動化設備",
+        eq1_1: "SP-450 R2、R3、R4 機械手臂點位確認及調整。",
+        eq1_2: "機械手臂撞機後的關節及點位重新確認。",
+        eq1_3: "夾爪位置異常、物料滑落及設備干涉狀況確認。",
+        eq1_4: "了解機械手臂與生產設備的配合作業流程。",
+        eq2_title: "Sensor及設備控制",
+        eq2_1: "Sensor 感應異常及設備警報確認。",
+        eq2_2: "視覺辨識系統異常確認及調整。",
+        eq2_3: "輸送帶送料異常及物料位置偏移確認。",
+        eq2_4: "退料感測及設備動作異常追蹤。",
+        eq3_title: "設備機構及維護",
+        eq3_1: "震動盤送料異常確認。",
+        eq3_2: "反光片插銷模具打磨及調整。",
+        eq3_3: "鎖付套筒磨損及零件更換作業。",
+        eq3_4: "設備清潔、基本保養及異常追蹤。",
+        eq3_5: "SP-812 轉盤及後蓋模具異常追蹤。",
+        eq4_title: "品質檢查及異常回報",
+        eq4_1: "軸心異物、牙紋不良、無牙紋及歪斜檢查。",
+        eq4_2: "反修品及不良品確認。",
+        eq4_3: "設備異常原因、影響及處理方式整理。",
+        eq4_4: "撰寫異常報告並向主管及相關人員回報。",
+        sec_edu: "三、學歷與學習經歷",
+        edu_uni: "國立勤益科技大學",
+        edu_uni_grade: "大學二年級",
+        edu_uni_dept: "科系：資訊工程系",
+        edu_uni_focus: "學習方向：資訊技術、程式設計及電腦硬體相關知識。",
+        edu_hs: "高中學習經歷",
+        edu_hs_1: "曾參與 Arduino 程式設計課程。",
+        edu_hs_2: "具備基礎程式設計及感測器應用概念。",
+        edu_hs_3: "參與 Arduino 濕度感測器專題製作。",
+        sec_cert: "八、證照",
+        cert_name: "電腦硬體裝修丙級技術士",
+        cert_sub: "中華民國技術士證照",
+        sec_proj: "四、專題實作經驗",
+        proj_title: "Arduino 濕度感測器製作",
+        proj_1: "高一參與 Arduino 程式設計課程。",
+        proj_2: "使用 Arduino 開發板搭配濕度感測器，製作環境濕度偵測裝置。",
+        proj_3: "整合手機顯示功能，使使用者能透過手機查看感測器所偵測的濕度數據。",
+        proj_4: "學習 Arduino 基本操作、感測器應用及程式設計。",
+        proj_5: "培養軟硬體整合、實作及問題解決能力。",
+        sec_skills: "七、專業技能",
+        th_cat: "技能類別",
+        th_cap: "具備能力",
+        sk1_cat: "Arduino 應用",
+        sk1_cap: "Arduino 基礎操作、濕度感測器應用",
+        sk2_cat: "程式設計",
+        sk2_cap: "基礎程式設計概念",
+        sk3_cat: "機台操作",
+        sk3_cap: "生產設備操作、上下料、機台看顧",
+        sk4_cat: "自動化設備",
+        sk4_cap: "機械手臂點位調整",
+        sk5_cat: "感測系統",
+        sk5_cap: "Sensor、視覺辨識異常確認",
+        sk6_cat: "設備維護",
+        sk6_cap: "機台日常保養、基本維修及異常處理",
+        sk7_cat: "生產作業",
+        sk7_cap: "生產流程、產品轉站及站點交接",
+        sk8_cat: "問題處理",
+        sk8_cap: "設備警報確認、基本故障排除及異常回報",
+        sec_traits: "九、個人特質與工作態度",
+        tr1_t: "認真負責",
+        tr1_d: "重視工作品質，確實完成交辦事項。",
+        tr2_t: "主動學習",
+        tr2_d: "願意學習新的機械設備操作及維修技術。",
+        tr3_t: "實務能力",
+        tr3_d: "具備多年工廠現場操作及設備維護相關經驗。",
+        tr4_t: "應變能力",
+        tr4_d: "面對機台異常時，能協助確認問題並配合處理。",
+        tr5_t: "團隊合作",
+        tr5_d: "能配合現場人員及生產需求，維持工作流程順暢。",
+        sec_asp: "十、自我期許",
+        asp_p1: "從高中開始接觸 Arduino 專題，到後續進入不同公司實習，我逐漸培養出對機械設備、自動化技術及工廠生產流程的興趣。",
+        asp_p2: "透過業泓股份有限公司及台萬股份有限公司的實習經驗，我累積了不同類型的機台操作與設備維護經驗，也接觸機械手臂點位調整、Sensor 感測、設備異常確認及基本故障排除等工作。",
+        asp_quote: "「我認為設備工程不只是讓機台正常運作，更需要具備觀察、分析及解決問題的能力。」",
+        asp_p3: "未來希望能進入科技製造或半導體相關產業，持續提升機械設備、自動化控制及機械手臂相關專業能力，累積更多設備維修與故障排除經驗，逐步成為具備獨立作業及問題解決能力的設備工程人才。",
+        footer_name: "林宥任 (You-Ren Lin)｜設備工程師個人履歷"
+      },
+      "en": {
+        page_title: "Resume | You-Ren Lin - Equipment Engineer",
+        nav_brand: "You-Ren Lin | Equipment Engineer",
+        nav_about: "Summary",
+        nav_exp: "Experience",
+        nav_equip: "Equipment Practice",
+        nav_proj: "Projects & Edu",
+        nav_skills: "Skills",
+        nav_asp: "Aspirations",
+        btn_print: "Print / Save PDF",
+        hero_role: "Target Position: Equipment Engineer",
+        hero_name: "You-Ren Lin (林宥任)",
+        hero_edu: "National Chin-Yi University of Technology | B.S. in Computer Science (Sophomore)",
+        hero_cert: "Class C Technician in Computer Hardware Repair",
+        sec_about: "2. Personal Summary",
+        about_p1: "Equipped with hands-on Arduino project implementation and multiple years of factory internship experience, continuously accumulating skills in machinery operation, production workflows, and equipment maintenance from high school through university. Participated in developing an Arduino humidity sensor project, gaining foundational programming, sensor application, and hardware-software integration skills.",
+        about_p2: "Completed a one-year internship at Yehong Co., Ltd. during senior high school, focusing on machine loading/unloading, production operations, station transfers, and basic maintenance. Currently interning as a Technician at Taiwan Co., Ltd. during freshman and sophomore years, responsible for robotic arm teach-point calibration, routine maintenance, anomaly diagnostics, basic troubleshooting, and production operations.",
+        about_p3: "Gained hands-on experience with automated equipment such as AI 450, 811, and SP-812, building practical proficiency in robotic arms, sensors, conveyors, vibratory bowl feeders, and machine vision systems.",
+        about_p4: "Through multi-stage factory internships, developed strong capabilities in machine operation, maintenance, troubleshooting, and on-site emergency response, paired with a conscientious, proactive, and collaborative work ethic. Aspiring to grow in equipment engineering and automated machinery maintenance.",
+        about_img_cap: "Hands-on Automated Production Line & Precision Machinery Operations",
+        sec_exp: "5. Work & Internship Experience",
+        lbl_duties: "Key Responsibilities:",
+        lbl_outcome: "Key Achievements & Learning:",
+        exp2_title: "2. Taiwan Co., Ltd. | Technician Intern",
+        exp2_period: "University Freshman – Sophomore (Ongoing)",
+        exp2_d1: "Operate production line machinery and execute daily manufacturing tasks.",
+        exp2_d2: "Adjust and calibrate robotic arm operating coordinates to meet production specifications.",
+        exp2_d3: "Perform daily machine maintenance and preventive upkeep.",
+        exp2_d4: "Respond to machine buzzers and equipment alarms, diagnosing root causes to restore normal operation.",
+        exp2_d5: "Operate and maintain automated equipment including AI 450, 811, and SP-812.",
+        exp2_d6: "Inspect and verify anomalies in sensors, conveyors, vibratory bowl feeders, and vision inspection systems.",
+        exp2_d7: "Collaborate with engineering staff on spare parts replacement, teach-point tuning, and process improvements.",
+        exp2_d8: "Inspect shaft quality for foreign particles, defective threads, and misalignment.",
+        exp2_d9: "Compile equipment anomaly logs, draft incident reports, and report findings to supervisors.",
+        exp2_d10: "Coordinate with on-site production demands to ensure uninterrupted line operation.",
+        exp2_out: "Accumulated solid experience in robotic arm coordinate tuning, preventive maintenance, and anomaly resolution, deepening understanding of automated systems. Enhanced operational proficiency, on-site adaptability, and root-cause analysis skills through active participation in equipment troubleshooting.",
+        exp1_title: "1. Yehong Co., Ltd. | Intern",
+        exp1_period: "High School Senior Year (1 Year)",
+        exp1_d1: "Handled loading and unloading operations for production machinery.",
+        exp1_d2: "Operated and monitored equipment to verify stable performance.",
+        exp1_d3: "Sorted processed parts and transferred them to designated workstations for subsequent stages.",
+        exp1_d4: "Assisted with basic machine troubleshooting.",
+        exp1_d5: "Learned mechanical repair techniques and daily preventive maintenance.",
+        exp1_d6: "Ensured smooth production flow and accurate product handovers between stations.",
+        exp1_out: "Became thoroughly familiar with shop-floor workflows and machine operations over a full year, mastering basic maintenance, troubleshooting, and workplace safety protocols.",
+        sec_equip: "6. Practical Equipment Experience",
+        equip_badge: "Automation・Robotics・Sensor Control・Mechanism Maintenance",
+        eq1_title: "Robotic Arms & Automated Equipment",
+        eq1_1: "Point verification and calibration for SP-450 R2, R3, and R4 robotic arms.",
+        eq1_2: "Post-collision joint inspection and coordinate recalibration for robotic arms.",
+        eq1_3: "Troubleshooting gripper alignment errors, part slippage, and mechanical interference.",
+        eq1_4: "Understanding synchronized workflows between robotic arms and production machinery.",
+        eq2_title: "Sensors & Equipment Control",
+        eq2_1: "Sensor detection fault verification and equipment alarm diagnostics.",
+        eq2_2: "Machine vision system anomaly inspection and parameter adjustment.",
+        eq2_3: "Conveyor feeding malfunction and material position offset verification.",
+        eq2_4: "Ejection sensor checks and abnormal actuator movement tracking.",
+        eq3_title: "Mechanical Systems & Maintenance",
+        eq3_1: "Vibratory bowl feeder jam and feeding anomaly inspection.",
+        eq3_2: "Polishing and adjustment of reflector pin molds.",
+        eq3_3: "Inspection of worn fastening sockets and replacement of mechanical components.",
+        eq3_4: "Equipment cleaning, routine maintenance, and anomaly follow-up.",
+        eq3_5: "Tracking rotary table and rear-cover mold anomalies on SP-812 machines.",
+        eq4_title: "Quality Inspection & Anomaly Reporting",
+        eq4_1: "Shaft inspection for foreign debris, damaged threads, missing threads, and tilting.",
+        eq4_2: "Verification and segregation of reworked and defective products.",
+        eq4_3: "Documenting root causes, production impact, and corrective actions for equipment faults.",
+        eq4_4: "Writing structured anomaly reports and briefing supervisors and relevant teams.",
+        sec_edu: "3. Education & Academic Background",
+        edu_uni: "National Chin-Yi University of Technology",
+        edu_uni_grade: "Sophomore (Year 2)",
+        edu_uni_dept: "Department: Computer Science and Information Engineering",
+        edu_uni_focus: "Focus Areas: Information technology, programming, and computer hardware architecture.",
+        edu_hs: "High School Academic Experience",
+        edu_hs_1: "Completed Arduino programming coursework.",
+        edu_hs_2: "Acquired foundational programming and sensor application concepts.",
+        edu_hs_3: "Developed an Arduino humidity sensor capstone project.",
+        sec_cert: "8. Certification",
+        cert_name: "Class C Technician in Computer Hardware Repair",
+        cert_sub: "National Technician Skill Certification (Taiwan)",
+        sec_proj: "4. Hands-on Project Experience",
+        proj_title: "Arduino Humidity Sensor Implementation",
+        proj_1: "Enrolled in Arduino programming courses during freshman year of high school.",
+        proj_2: "Built an ambient humidity detection device using an Arduino board and humidity sensor.",
+        proj_3: "Integrated mobile display connectivity allowing users to monitor real-time humidity readings via smartphone.",
+        proj_4: "Mastered basic Arduino operations, sensor interfacing, and embedded coding.",
+        proj_5: "Cultivated hardware-software integration, hands-on prototyping, and problem-solving skills.",
+        sec_skills: "7. Professional Skills",
+        th_cat: "Skill Category",
+        th_cap: "Core Competencies",
+        sk1_cat: "Arduino Applications",
+        sk1_cap: "Basic Arduino operation, humidity sensor integration",
+        sk2_cat: "Programming",
+        sk2_cap: "Foundational programming concepts",
+        sk3_cat: "Machine Operation",
+        sk3_cap: "Production equipment operation, loading/unloading, machine monitoring",
+        sk4_cat: "Automated Equipment",
+        sk4_cap: "Robotic arm teach-point calibration & adjustment",
+        sk5_cat: "Sensing Systems",
+        sk5_cap: "Sensor & machine vision anomaly verification",
+        sk6_cat: "Equipment Maintenance",
+        sk6_cap: "Daily preventive maintenance, basic repair, and fault handling",
+        sk7_cat: "Production Operations",
+        sk7_cap: "Production workflows, station transfers, and shift handovers",
+        sk8_cat: "Troubleshooting",
+        sk8_cap: "Alarm verification, basic fault resolution, and incident reporting",
+        sec_traits: "9. Personal Traits & Work Ethic",
+        tr1_t: "Conscientious & Responsible",
+        tr1_d: "Committed to work quality and reliably completing assigned tasks.",
+        tr2_t: "Proactive Learner",
+        tr2_d: "Eager to master new machinery operations and maintenance technologies.",
+        tr3_t: "Practical Hands-on Ability",
+        tr3_d: "Years of real-world shop-floor operation and equipment maintenance experience.",
+        tr4_t: "Adaptability",
+        tr4_d: "Capable of rapidly identifying issues and assisting with corrective actions during equipment alarms.",
+        tr5_t: "Teamwork",
+        tr5_d: "Collaborates seamlessly with on-site staff to maintain smooth production flows.",
+        sec_asp: "10. Career Aspirations",
+        asp_p1: "From building Arduino projects in high school to interning across multiple manufacturing companies, I have cultivated a deep passion for mechanical equipment, automation technology, and factory production workflows.",
+        asp_p2: "Through my internships at Yehong Co., Ltd. and Taiwan Co., Ltd., I gained diverse experience in machinery operation and maintenance, including robotic arm point tuning, sensor diagnostics, equipment anomaly verification, and basic troubleshooting.",
+        asp_quote: "\"I believe equipment engineering goes beyond keeping machines running—it requires keen observation, analytical thinking, and systematic problem-solving.\"",
+        asp_p3: "In the future, I aim to join the high-tech manufacturing or semiconductor industry, continuously advancing my expertise in mechanical systems, automated control, and robotics to become an independent, solution-driven Equipment Engineer.",
+        footer_name: "You-Ren Lin (林宥任) | Equipment Engineer Resume"
+      },
+      "ja": {
+        page_title: "履歴書｜林宥任 - 設備エンジニア",
+        nav_brand: "林宥任｜設備エンジニア",
+        nav_about: "自己紹介",
+        nav_exp: "実習・職務経歴",
+        nav_equip: "設備実務経験",
+        nav_proj: "研究・学歴",
+        nav_skills: "専門スキル",
+        nav_asp: "自己PR・抱負",
+        btn_print: "印刷 / PDF保存",
+        hero_role: "希望職種：設備エンジニア（設備保全・自動化）",
+        hero_name: "林 宥任（リン・ヨウレン）",
+        hero_edu: "国立勤益科技大学｜情報工学科（資訊工程系）大学2年",
+        hero_cert: "コンピューターハードウェア修理 丙級技術士",
+        sec_about: "二、自己紹介・職務要約",
+        about_p1: "Arduinoを用いた開発プロジェクトの実践経験と、複数年にわたる工場実習の経験を有しています。高校から大学にかけて機械設備の操作、生産プロセス、設備保全に関するスキルを着実に培ってきました。Arduino湿度センサーの製作に携わり、基礎的なプログラミング、センサー応用、ハードウェアとソフトウェアの統合に関する知識を備えています。",
+        about_p2: "高校3年次には業泓股份有限公司にて1年間のインターンシップを経験し、主に工作機械のローディング・アンローディング、生産作業、工程間搬送、設備の基本メンテナンスを担当しました。大学1・2年次からは台萬股份有限公司にて技術員実習生として勤務を継続しており、産業用ロボットアームのティーチング（ポイント調整）、日常点検、設備異常の確認、一次トラブルシューティングおよび生産業務に従事しています。",
+        about_p3: "実習期間中にはAI 450、811、SP-812などの自動化設備にも携わり、ロボットアーム、各種センサー、コンベア、パーツフィーダー（振動盤）、画像認識システムに関する実務経験を積みました。",
+        about_p4: "各段階の実習を通じて、設備操作、保全、異常対応および現場での臨機応変な対応力を養い、真面目で責任感が強く、主体的に学びチームと協調する姿勢を大切にしています。今後は設備エンジニアおよび自動化設備保全の分野でさらなる成長を目指します。",
+        about_img_cap: "自動化生産ラインおよび精密機械設備の実務オペレーション",
+        sec_exp: "五、職務・インターンシップ経歴",
+        lbl_duties: "主な業務内容：",
+        lbl_outcome: "実習での成果・習得スキル：",
+        exp2_title: "2. 台萬股份有限公司｜技術員インターン生",
+        exp2_period: "大学1年〜2年（現在継続中）",
+        exp2_d1: "生産ラインの設備操作および製品の製造作業。",
+        exp2_d2: "生産要件に適合するようロボットアームの動作ポイント（座標）を調整。",
+        exp2_d3: "設備の日常点検および基本的な予防保全の実施。",
+        exp2_d4: "設備の警報・アラーム発生時の初期確認および正常稼働への復旧対応。",
+        exp2_d5: "AI 450、811、SP-812などの自動化設備の操作・管理。",
+        exp2_d6: "センサー、コンベア、パーツフィーダー、画像認識システムの異常確認。",
+        exp2_d7: "関係部署と連携した設備部品の交換、ポイント微調整および異常改善作業。",
+        exp2_d8: "シャフト（軸心）の品質検査（異物付着、ねじ山不良、傾き等の確認）。",
+        exp2_d9: "設備異常記録の整理、報告書作成および上長への報告。",
+        exp2_d10: "現場の生産計画に合わせたラインの安定稼働維持。",
+        exp2_out: "継続的な実習を通じて、ロボットアームのポイント調整、設備保全、異常処理の経験を蓄積し、自動化設備の稼働メカニズムへの理解を深めました。また、異常原因の特定と改善作業に参画することで、設備操作の熟練度、現場対応力、問題分析力を向上させました。",
+        exp1_title: "1. 業泓股份有限公司｜インターン生",
+        exp1_period: "高校3年次（1年間）",
+        exp1_d1: "生産設備へのワークの投入・取出（ローディング・アンローディング）作業。",
+        exp1_d2: "設備の操作および稼働状況の監視・正常動作確認。",
+        exp1_d3: "加工完了製品の整理および次工程ステーションへの搬送・引き継ぎ。",
+        exp1_d4: "設備の基本的なトラブルシューティング補助。",
+        exp1_d5: "機械修理および日常的な設備保守・点検の習得。",
+        exp1_d6: "スムーズな生産フローの維持と確実な製品受け渡し。",
+        exp1_out: "1年間の工場実習を通じ、製造現場の生産フローや設備操作方法を習得するとともに、設備保全、一次故障対応、現場安全管理の意識を身につけ、実践的な問題解決能力を高めました。",
+        sec_equip: "六、設備実務経験",
+        equip_badge: "自動化設備・ロボットアーム・センサー制御・機構保全",
+        eq1_title: "ロボットアームおよび自動化設備",
+        eq1_1: "SP-450 R2、R3、R4 ロボットアームの動作ポイント確認および調整。",
+        eq1_2: "ロボットアーム衝突後の各関節および動作ポイントの再確認・再設定。",
+        eq1_3: "グリッパー（チャック）位置異常、ワーク滑り、設備干渉状況の確認。",
+        eq1_4: "ロボットアームと生産設備の連動プロセスおよびシーケンスの把握。",
+        eq2_title: "センサーおよび設備制御",
+        eq2_1: "センサー検出異常および設備アラームの確認。",
+        eq2_2: "画像認識システムの異常確認および調整。",
+        eq2_3: "コンベア搬送異常およびワーク位置ずれの確認。",
+        eq2_4: "排出センサーの検知および設備動作異常の追跡調査。",
+        eq3_title: "設備機構およびメンテナンス",
+        eq3_1: "パーツフィーダー（振動盤）の供給異常確認。",
+        eq3_2: "反射板ピン金型の研磨および微調整。",
+        eq3_3: "締結用ソケットの摩耗点検および部品交換作業。",
+        eq3_4: "設備清掃、基本メンテナンスおよび異常経過の追跡。",
+        eq3_5: "SP-812 ターンテーブルおよびリアカバー金型の異常追跡。",
+        eq4_title: "品質検査および異常報告",
+        eq4_1: "シャフトの異物、ねじ山不良、ねじ切り漏れ、傾きの検査。",
+        eq4_2: "手直し品（リワーク品）および不良品の確認・選別。",
+        eq4_3: "設備異常の発生原因、影響範囲および処置方法の整理。",
+        eq4_4: "異常報告書の作成および上長・関係者への報告。",
+        sec_edu: "三、学歴・学習経歴",
+        edu_uni: "国立勤益科技大学",
+        edu_uni_grade: "大学2年次",
+        edu_uni_dept: "学科：情報工学科（資訊工程系）",
+        edu_uni_focus: "専攻分野：情報技術、プログラミングおよびコンピューターハードウェア関連知識。",
+        edu_hs: "高校時代の学習経歴",
+        edu_hs_1: "Arduinoプログラミング講座を受講。",
+        edu_hs_2: "基礎的なプログラミングおよびセンサー応用の概念を習得。",
+        edu_hs_3: "Arduino湿度センサーの課題研究・製作に参画。",
+        sec_cert: "八、保有資格",
+        cert_name: "コンピューターハードウェア修理 丙級技術士",
+        cert_sub: "台湾国家技術士資格",
+        sec_proj: "四、プロジェクト実践経験",
+        proj_title: "Arduino 湿度センサー装置の製作",
+        proj_1: "高校1年次にArduinoプログラミング講座を受講。",
+        proj_2: "Arduino開発ボードと湿度センサーを組み合わせ、環境湿度検知装置を製作。",
+        proj_3: "スマートフォン表示機能を統合し、センサーが計測した湿度データをスマホで確認可能に実装。",
+        proj_4: "Arduinoの基本操作、センサー応用およびプログラミングを習得。",
+        proj_5: "ハードウェアとソフトウェアの統合力、実装力および問題解決能力を養成。",
+        sec_skills: "七、専門スキル一覧",
+        th_cat: "スキル区分",
+        th_cap: "習得能力・実務レベル",
+        sk1_cat: "Arduino 応用",
+        sk1_cap: "Arduino基本操作、湿度センサー応用開発",
+        sk2_cat: "プログラミング",
+        sk2_cap: "基礎的なプログラミング概念・実装",
+        sk3_cat: "設備オペレーション",
+        sk3_cap: "生産設備操作、ローディング/アンローディング、稼働監視",
+        sk4_cat: "自動化設備",
+        sk4_cap: "産業用ロボットアームのポイント調整・ティーチング",
+        sk5_cat: "センシングシステム",
+        sk5_cap: "センサー・画像認識システムの異常確認",
+        sk6_cat: "設備保全",
+        sk6_cap: "設備の日常点検、基本修理および異常処理",
+        sk7_cat: "生産管理作業",
+        sk7_cap: "生産プロセス管理、工程間搬送およびシフト引き継ぎ",
+        sk8_cat: "トラブル対応",
+        sk8_cap: "設備アラーム確認、一次故障排除および異常報告",
+        sec_traits: "九、人物像・仕事への姿勢",
+        tr1_t: "真面目・責任感",
+        tr1_d: "作業品質を重視し、任された業務を確実に遂行します。",
+        tr2_t: "主体的な学習意欲",
+        tr2_d: "新しい機械設備の操作や保全技術を積極的に学び続けます。",
+        tr3_t: "実践的な現場力",
+        tr3_d: "複数年にわたる製造現場での操作および設備保全の実務経験を備えています。",
+        tr4_t: "臨機応変な対応力",
+        tr4_d: "設備異常の発生時にも冷静に状況を確認し、迅速な復旧に協力できます。",
+        tr5_t: "チームワーク",
+        tr5_d: "現場スタッフや生産状況と密に連携し、円滑な業務フローを維持します。",
+        sec_asp: "十、今後の抱負・自己PR",
+        asp_p1: "高校時代のArduinoプロジェクトをきっかけに、その後の複数社でのインターンシップを通じて、機械設備、自動化技術および工場の生産プロセスへの関心を深めてきました。",
+        asp_p2: "業泓股份有限公司および台萬股份有限公司での実習経験を通じ、多様な設備の操作と保全スキルを培うとともに、ロボットアームのポイント調整、センサー検知、設備異常の確認、一次トラブルシューティングなどの実務を経験しました。",
+        asp_quote: "「設備エンジニアの役割は単に機械を動かし続けることだけではなく、観察力・分析力・問題解決力を発揮することにあると考えています。」",
+        asp_p3: "今後はハイテク製造業や半導体関連産業において、機械設備、自動化制御およびロボットアームに関する専門性をさらに高め、設備修理や故障解析の経験を積み重ねることで、自律的に課題を解決できる設備エンジニアへと成長してまいります。",
+        footer_name: "林宥任 (You-Ren Lin)｜設備エンジニア 履歴書"
+      }
+    };
+
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations["zh-TW"];
+      document.documentElement.lang = lang;
+
+      if (dict.page_title) {
+        document.title = dict.page_title;
+      }
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      document.querySelectorAll(".i18n-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+
+      try {
+        localStorage.setItem("resume_lang", lang);
+      } catch (e) {}
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      let savedLang = "zh-TW";
+      try {
+        savedLang = localStorage.getItem("resume_lang") || "zh-TW";
+      } catch (e) {}
+      setLanguage(savedLang);
+    });
+  </script>
+</body>
+</html>
